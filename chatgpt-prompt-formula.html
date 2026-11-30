@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="A free beginner-friendly guide to the five parts of a clearer ChatGPT prompt.">
+<meta name="theme-color" content="#07172d">
+<title>The 5-Part ChatGPT Prompt Formula | DigitalFlow Lab</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+.guide{max-width:900px;margin:0 auto;padding:3rem 1.25rem}.guide h1 span{color:#20d8e8}.intro{font-size:1.1rem;line-height:1.7;color:#c7d5e7}.part{background:#10243d;border:1px solid #254666;border-radius:16px;padding:1.2rem;margin:1rem 0}.part h2{margin:.1rem 0 .5rem}.part p{line-height:1.6}.example{background:#07172d;border-radius:10px;padding:1rem;color:#d7faff;line-height:1.6}.prompt{background:#07172d;border:1px solid #20d8e8;border-radius:14px;padding:1.2rem;line-height:1.7;white-space:pre-wrap}.action{display:inline-block;background:#20d8e8;color:#041321;padding:.8rem 1.1rem;border-radius:999px;text-decoration:none;font-weight:700;border:0;cursor:pointer}.note{color:#a9bad0;font-size:.9rem}
+</style></head>
+<body><header><a class="brand" href="index.html"><span class="mark">DF</span>DigitalFlow <b>Lab</b></a><nav><a href="index.html">Home</a><a href="index.html#resources">Free resources</a></nav></header>
+<main class="guide"><p class="eyebrow">AI PRODUCTIVITY SERIES #2 · FREE GUIDE</p>
+<h1>The 5-Part <span>ChatGPT Prompt Formula</span></h1>
+<p class="intro">A useful prompt tells the AI what perspective to take, what to do, what it needs to know, how to present the answer, and which limits to follow. Use these five parts as a flexible checklist—not a rigid rule.</p>
+<section class="part"><h2>1. Role</h2><p>Tell ChatGPT what perspective or expertise to use.</p><div class="example">“Act as a patient study coach…”</div></section>
+<section class="part"><h2>2. Task</h2><p>State exactly what you want it to do.</p><div class="example">“Create a 7-day study plan…”</div></section>
+<section class="part"><h2>3. Context</h2><p>Give relevant background, goals, level, and requirements.</p><div class="example">“I am a student preparing for exams. I need to revise Maths, Physics and Chemistry…”</div></section>
+<section class="part"><h2>4. Format</h2><p>Specify how you want the answer organized.</p><div class="example">“Present it as a clear table with daily tasks…”</div></section>
+<section class="part"><h2>5. Constraints</h2><p>Add useful limits such as time, length, tone, or available resources.</p><div class="example">“Keep it realistic, simple, and under 200 words per day…”</div></section>
+<h2>Copy-ready example</h2>
+<div class="prompt" id="prompt">Act as a patient study coach. Create a 7-day study plan for my upcoming exams. I need to revise Maths, Physics and Chemistry. Present the plan as a clear table with daily tasks. Keep it realistic, simple, and under 200 words per day.</div>
+<p><button class="action" onclick="copyPrompt()">Copy example prompt</button></p><p class="note" id="status" aria-live="polite">Tip: Replace the subjects, timeframe and limits with your own details.</p>
+<section class="part"><h2>Make it work better</h2><ul><li>Give relevant information, but avoid sharing private or sensitive details.</li><li>Ask for a first draft, then refine it with feedback.</li><li>Check important facts instead of assuming every AI answer is correct.</li></ul></section>
+<p><a class="action" href="index.html">Explore more free resources</a></p>
+</main><footer><a class="brand" href="index.html"><span class="mark">DF</span>DigitalFlow <b>Lab</b></a><p>© 2026 DigitalFlow Lab · Learn · Create · Grow</p></footer>
+<script>function copyPrompt(){const t=document.getElementById('prompt').innerText;navigator.clipboard.writeText(t).then(()=>document.getElementById('status').textContent='Copied! Paste the prompt into ChatGPT and customize it.').catch(()=>document.getElementById('status').textContent='Select and copy the example prompt above.');}</script>
+</body></html>
